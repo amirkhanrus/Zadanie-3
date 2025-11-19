@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+.avatar-with-badge {
+  position: relative;
+  display: inline-block;
+}
+
+.avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-with-badge::after {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 20px;
+  height: 20px;
+  background-color: #000000; 
+  
+  border-radius: 50%;
+}
+
+.menu {
+    text-align: center;
+    background-image: url("Флаг.webp");
+    border-radius: 30px;
+    padding: 10px;
+    margin: 15px;
+}
+
+.online-dot {
+    font-size: 30px;
+    padding: 20px;
+}
+
+.nav {
+   margin-top: 10px;
+   display: flex;
+   justify-content: center;
+   gap: 55px;
+   
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px ;
+    background-color: rgb(92, 10, 245);
+    border-radius: 20px;
+    font-size: larger;
+}
+
+.nav a:hover {
+    background-color: rgb(6, 2, 253);
+    color: black;
+    transition: 1s;
+}
+
+.content1 {
+    text-align: left;
+    background-color: darkgreen;
+    background-size: contain;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 5px;
+    font-weight: 900;
+}
+
+#zaol {
+    color: rgb(0, 0, 0);
+    font-weight: 900;
+    text-align: center;
+    text-shadow: 1px 1px 4px #000;
+}
+
+.ecs {
+    color: rgb(248, 247, 252);
+}
+
+.content2 {
+    border-radius: 30px;
+    padding: 10px;
+    margin: 5px;
+   
+}
+
+#block2 {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 20px;
+}
+
+#glav {
+    text-align: center;
+    background-color: aqua;
+    border-radius: 25px;
+    font-family: fantasy;
+    position: sticky;
+    top: 0;
+    
+    color: rgb(8, 8, 8);
+    padding: 10px;
+}
+
+
+#block2 img { 
+   width: 300px;
+   height: 250px;
+}
+
+figcaption {
+    display: grid;
+    width: 300px;
+}
+
+.content3 {
+    border-radius: 30px;
+    background-color: darkgreen;
+    padding: 10px;
+    margin: 15px;
+}
+
+.perc {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+}
+
+.vibr {
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+color: gold;
+}
+
+#tip {display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+color: aliceblue;
+font-size: larger;
+font-weight: 700;}
+
+.footer {
+    background-color: blue;
+    text-align: center;
+}
+
+#blo {
+    display: flex;
+    justify-content: right;
+    color: #000;
+    padding: 5px;
+    margin: 10px;
+}
+
+#blo1 {
+    display: flex;
+    justify-content: right;
+    color: #000;
+    padding: 5px;
+}
